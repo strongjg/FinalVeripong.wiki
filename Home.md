@@ -1,4 +1,4 @@
-YouTube Link: https://youtu.be/lnxS8m8-qH8
+**YouTube Link: https://youtu.be/lnxS8m8-qH8**
 
 For our ECE287 final project, we worked to implement the popular arcade game, "Pong", in the Verilog programming language using VGA components. The project works by emulating the natural features of Pong, and can use player input to move paddles and deflect the ball in the opposite direction. This repository and the files inside are designed to emulate and display the game's key features using the Cyclone IV-E DE2-115 FPGA board.
 
@@ -10,7 +10,7 @@ The VGA module used for this project, vga_adapter, was generously donated to us 
 
 In summary, this project is runnable and can be used with the DE2-115 FPGA board for VGA output. However, there are glitches within the game's code that have not been fixed. For example, whenever Player 2 moves their paddle, it will lock Player 1's functionality of their paddle, and whenever the ball reaches a corner, it will not change the direction of the ball. Regardless, this game is playable, and can provide much of the same functionality as its arcade counterpart.
 
-Modules used in project:
+**Modules used in project:**
 
 veripong.v - Instantites the border and vga_adapter modules to provide in-game functionality and display of game mechanics and visuals.
 
@@ -18,7 +18,7 @@ border.v - Provides the game mechanics and visuals, including drawing and erasin
 
 vga_adapter.v (Provided by Chris Lallo) - Translates gameplay onto a screen using VGA components.
 
-Images:
+**Images:**
 
 ![Picture1](https://user-images.githubusercontent.com/119461847/206813084-94d98186-e726-4477-b038-5669b24cdfa2.jpg)
 ![Picture2](https://user-images.githubusercontent.com/119461847/206813083-6d585e0e-e0d5-429d-a5e3-036ea864eebe.jpg)
