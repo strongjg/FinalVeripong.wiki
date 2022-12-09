@@ -10,8 +10,7 @@ The VGA module used for this project, vga_adapter, was generously donated to us 
 
 In summary, this project is runnable and can be used with the DE2-115 FPGA board for VGA output. However, there are glitches within the game's code that have not been fixed. For example, whenever Player 2 moves their paddle, it will lock Player 1's functionality of their paddle, and whenever the ball reaches a corner, it will not change the direction of the ball. Regardless, this game is playable, and can provide much of the same functionality as its arcade counterpart.
 
-Modules used in project:
-veripong - Instantites the border and vga_adapter modules to provide in-game functionality and display of game mechanics and visuals.
+Modules used in project:                                                                                                                        veripong - Instantites the border and vga_adapter modules to provide in-game functionality and display of game mechanics and visuals.
 border.v - Provides the game mechanics and visuals, including drawing and erasing objects based on clock cycles and inputs.
 vga_adapter.v (Provided by Chris Lallo) - Translates gameplay onto a screen using VGA components.
 
