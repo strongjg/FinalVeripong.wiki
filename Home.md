@@ -19,6 +19,7 @@ border.v - Provides the game mechanics and visuals, including drawing and erasin
 vga_adapter.v (Provided by Chris Lallo) - Translates gameplay onto a screen using VGA components.
 
 Images:
+
 ![Picture1](https://user-images.githubusercontent.com/119461847/206813084-94d98186-e726-4477-b038-5669b24cdfa2.jpg)
 ![Picture2](https://user-images.githubusercontent.com/119461847/206813083-6d585e0e-e0d5-429d-a5e3-036ea864eebe.jpg)
 ![Picture3](https://user-images.githubusercontent.com/119461847/206813079-124bcec6-4730-4252-8e31-977d6fdfba25.jpg)
