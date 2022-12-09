@@ -12,7 +12,7 @@ In summary, this project is runnable and can be used with the DE2-115 FPGA board
 
 Modules used in project:
 
-veripong - Instantites the border and vga_adapter modules to provide in-game functionality and display of game mechanics and visuals.
+veripong.v - Instantites the border and vga_adapter modules to provide in-game functionality and display of game mechanics and visuals.
 
 border.v - Provides the game mechanics and visuals, including drawing and erasing objects based on clock cycles and inputs.
 
