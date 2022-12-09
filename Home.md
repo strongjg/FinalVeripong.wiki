@@ -1,6 +1,6 @@
 YouTube Link: https://youtu.be/lnxS8m8-qH8
 
-For our ECE287 final project, we worked to implement the popular arcade game, "Pong", in the Verilog programming language using VGA components. The project works by emulating the natural features of Pong, and can use player input to move paddles and deflect the ball in the opposite direction. This repository and the files inside are designed to emulate and display the game's key features using the Cyclone IVE DE2-115 FPGA board.
+For our ECE287 final project, we worked to implement the popular arcade game, "Pong", in the Verilog programming language using VGA components. The project works by emulating the natural features of Pong, and can use player input to move paddles and deflect the ball in the opposite direction. This repository and the files inside are designed to emulate and display the game's key features using the Cyclone IV-E DE2-115 FPGA board.
 
 The game of PONG was originally released in 1972 for the ATARI game system by engineers Allan Alcorn and Nolan Bushnell. Being as one of the first video games ever developed, it uses a more simplistic design to simulate table tennis onto a virtual screen. The main goal of the game is to use paddles, each representing a player for two players each, to send a ball towards your opponent to score points upon getting a goal. The ball can be reflected off paddles, and would bounce off the walls of the field to provide inconsistency in ball movement and player strategy.
 
